@@ -17,3 +17,9 @@ They run in your browser. Nothing to install, and nothing you enter is sent anyw
 | **[GSC Quick Wins](https://anaselha.github.io/gsc-quick-wins/)** ([code](https://github.com/Anaselha/gsc-quick-wins)) | Find the searches that can bring more clicks soonest, from a Search Console export. |
 | **[Cannibal Check](https://anaselha.github.io/cannibal-check/)** ([code](https://github.com/Anaselha/cannibal-check)) | Find pages that compete for the same Google searches, and decide which to merge. |
 | **[Local Pages](https://anaselha.github.io/local-pages/)** ([code](https://github.com/Anaselha/local-pages)) | Plan a page for each service in each city, and see which cities lack local content. |
+
+## Apps
+
+| App | What it does |
+|---|---|
+| **[Carnet](https://anaselha.github.io/carnet/)** ([code](https://github.com/Anaselha/carnet)) | Leads, quotes, invoices and VAT for freelancers and small agencies in Morocco. In French. |
